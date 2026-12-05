@@ -1,0 +1,28 @@
+
+# Environnements virtuels
+venv/
+.venv/
+test_env/
+testpypi_env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Tests et couverture
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Construction et distribution
+build/
+dist/
+*.egg-info/
+
+# Fichiers générés par Cython
+optimisation_cython.c
+
+# IDE
+.vscode/
+.idea/
